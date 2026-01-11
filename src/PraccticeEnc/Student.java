@@ -8,7 +8,7 @@ public void setRoll(int roll) {
 	this.roll=roll;
 	}
 	else {
-	System.out.println("Invaild Roll no");
+	System.out.println("Invaild Roll number");
 	}
 	
 }
